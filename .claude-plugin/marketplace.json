@@ -1,0 +1,14 @@
+{
+  "name": "dreams",
+  "owner": {
+    "name": "Max Goff",
+    "email": "max.goff@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "dreams",
+      "source": "./",
+      "description": "/dream — consolidate Claude Code's persistent memory by reflecting on past sessions (local emulation of the Dreams API)."
+    }
+  ]
+}

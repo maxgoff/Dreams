@@ -1,0 +1,11 @@
+{
+  "name": "dreams",
+  "description": "Local emulation of Anthropic's Dreams API for Claude Code: /dream reflects on past session transcripts to consolidate persistent memory — duplicates merged, stale entries replaced, new insights surfaced. Input store is never modified; review the output, then apply or discard.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Max Goff",
+    "email": "max.goff@gmail.com"
+  },
+  "homepage": "https://platform.claude.com/docs/en/managed-agents/dreams",
+  "keywords": ["memory", "consolidation", "dreams", "curation"]
+}
